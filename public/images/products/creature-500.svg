@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" role="img" aria-label="Illustration of Creature energy drink 500ml bottle">
+  <defs>
+    <linearGradient id="pet" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1D1A0D"/>
+      <stop offset="0.2" stop-color="#4A360F"/>
+      <stop offset="0.42" stop-color="#7A5310"/>
+      <stop offset="0.62" stop-color="#3B2A0B"/>
+      <stop offset="1" stop-color="#171208"/>
+    </linearGradient>
+    <linearGradient id="label" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#040706"/>
+      <stop offset="0.2" stop-color="#18211C"/>
+      <stop offset="0.46" stop-color="#2C3831"/>
+      <stop offset="0.68" stop-color="#121815"/>
+      <stop offset="1" stop-color="#040605"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#39433D"/>
+      <stop offset="0.5" stop-color="#111714"/>
+      <stop offset="1" stop-color="#020403"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C8FF3D"/>
+      <stop offset="1" stop-color="#4BE37A"/>
+    </linearGradient>
+    <linearGradient id="bottleShine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.42"/>
+      <stop offset="0.75" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#90F23C" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#90F23C" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="labelClip">
+      <path d="M190 410 C190 392 410 392 410 410 L410 690 C410 712 190 712 190 690 Z"/>
+    </clipPath>
+  </defs>
+
+  <ellipse cx="300" cy="838" rx="146" ry="24" fill="#06141D" opacity="0.16"/>
+  <ellipse cx="300" cy="500" rx="270" ry="360" fill="url(#glowB)"/>
+
+  <!-- bottle silhouette -->
+  <path d="M250 164 C250 144 350 144 350 164 L350 240 C350 268 412 292 412 352 L412 760 C412 804 188 804 188 760 L188 352 C188 292 250 268 250 240 Z" fill="url(#pet)"/>
+
+  <!-- bottle highlights -->
+  <path d="M212 356 C212 318 260 296 267 260 L279 260 C270 304 230 322 230 360 L230 750 L212 746 Z" fill="url(#bottleShine)"/>
+  <path d="M376 364 C376 326 344 300 336 262 L343 262 C353 298 392 326 392 366 L392 742 L376 746 Z" fill="#FFFFFF" opacity="0.12"/>
+
+  <!-- liquid ridges -->
+  <g stroke="#1B1408" stroke-width="5" opacity="0.55">
+    <path d="M196 742 C250 760 350 760 404 742"/>
+    <path d="M202 756 C252 774 348 774 398 756"/>
+    <path d="M210 770 C258 786 342 786 390 770"/>
+  </g>
+
+  <!-- label -->
+  <path d="M190 410 C190 392 410 392 410 410 L410 690 C410 712 190 712 190 690 Z" fill="url(#label)"/>
+  <g clip-path="url(#labelClip)">
+    <circle cx="382" cy="448" r="62" fill="#B6FF39" opacity="0.16"/>
+    <g fill="url(#neon)">
+      <path d="M194 576 C262 486 342 418 424 372 C396 432 338 502 242 598 Z"/>
+      <path d="M236 606 C300 520 374 454 448 410 C422 470 368 532 286 628 Z" opacity="0.9"/>
+      <path d="M278 636 C334 562 396 498 462 458 C438 514 394 574 322 654 Z" opacity="0.65"/>
+    </g>
+    <g stroke="#C8FF3D" stroke-width="5" stroke-linecap="round" opacity="0.85">
+      <path d="M200 438l-20-16M222 422l-8-24M410 676l22 16"/>
+    </g>
+    <text x="300" y="542" text-anchor="middle" font-family="Anton, Impact, 'Arial Narrow', sans-serif" font-size="57" letter-spacing="1" fill="#FFFFFF">CREATURE</text>
+    <text x="300" y="574" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-weight="800" font-size="15" letter-spacing="5" fill="#C8FF3D">ENERGY DRINK</text>
+    <rect x="262" y="656" width="76" height="30" rx="15" fill="#C8FF3D"/>
+    <text x="300" y="677" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-weight="800" font-size="14" fill="#07100B">500 ml</text>
+  </g>
+
+  <!-- neck ring and cap -->
+  <rect x="246" y="234" width="108" height="16" rx="8" fill="#222B26"/>
+  <rect x="242" y="140" width="116" height="62" rx="14" fill="url(#cap)"/>
+  <g stroke="#5A665F" stroke-width="3" opacity="0.8">
+    <path d="M258 150v42M276 146v48M294 144v52M312 144v52M330 146v48M348 150v42"/>
+  </g>
+  <rect x="254" y="143" width="10" height="50" rx="5" fill="#FFFFFF" opacity="0.22"/>
+
+  <!-- droplets -->
+  <g fill="#FFFFFF" opacity="0.58">
+    <circle cx="226" cy="322" r="3.8"/><circle cx="242" cy="344" r="2.2"/><circle cx="382" cy="330" r="3.2"/>
+    <circle cx="366" cy="352" r="2.4"/><circle cx="216" cy="716" r="2.8"/><circle cx="386" cy="706" r="3"/>
+    <circle cx="402" cy="520" r="2.4"/><circle cx="199" cy="486" r="2.6"/>
+  </g>
+</svg>
