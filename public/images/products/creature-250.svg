@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" role="img" aria-label="Illustration of Creature energy drink 250ml can">
+  <defs>
+    <linearGradient id="canBody" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#050807"/>
+      <stop offset="0.16" stop-color="#17201B"/>
+      <stop offset="0.38" stop-color="#2E3A33"/>
+      <stop offset="0.5" stop-color="#111714"/>
+      <stop offset="0.8" stop-color="#0B100E"/>
+      <stop offset="1" stop-color="#030504"/>
+    </linearGradient>
+    <linearGradient id="canTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F2F5F3"/>
+      <stop offset="0.45" stop-color="#A7B0AB"/>
+      <stop offset="1" stop-color="#56605A"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C8FF3D"/>
+      <stop offset="1" stop-color="#4BE37A"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="0.6" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#90F23C" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#90F23C" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="canClip">
+      <path d="M178 186 C178 160 422 160 422 186 L422 730 C422 766 178 766 178 730 Z"/>
+    </clipPath>
+  </defs>
+
+  <ellipse cx="300" cy="817" rx="140" ry="24" fill="#06141D" opacity="0.16"/>
+  <ellipse cx="300" cy="500" rx="270" ry="330" fill="url(#glow)"/>
+
+  <!-- can body -->
+  <path d="M178 186 C178 160 422 160 422 182 L422 730 C422 766 178 766 178 730 Z" fill="url(#canBody)"/>
+  <g clip-path="url(#canClip)">
+    <!-- neon scene -->
+    <circle cx="392" cy="228" r="70" fill="#B6FF39" opacity="0.16"/>
+    <path d="M110 616 C180 520 270 540 330 470 C390 400 470 430 520 330 L520 760 L110 760 Z" fill="#4BE37A" opacity="0.16"/>
+    <!-- claw slashes -->
+    <g fill="url(#neon)">
+      <path d="M196 520 C270 418 360 300 448 238 C418 310 352 414 248 548 Z"/>
+      <path d="M250 554 C322 452 408 338 486 280 C454 354 392 452 300 582 Z" opacity="0.92"/>
+      <path d="M306 590 C370 498 440 400 506 348 C478 416 424 506 350 614 Z" opacity="0.72"/>
+    </g>
+    <!-- energy sparks -->
+    <g stroke="#C8FF3D" stroke-width="5" stroke-linecap="round" opacity="0.85">
+      <path d="M190 268l-24-20M214 250l-10-28M410 628l25 18M392 658l12 26"/>
+    </g>
+    <!-- label text -->
+    <text x="300" y="330" text-anchor="middle" font-family="Anton, Impact, 'Arial Narrow', sans-serif" font-size="61" letter-spacing="1.5" fill="#FFFFFF">CREATURE</text>
+    <text x="300" y="364" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-weight="800" font-size="16" letter-spacing="5.5" fill="#C8FF3D">ENERGY DRINK</text>
+    <rect x="252" y="670" width="96" height="34" rx="17" fill="#C8FF3D"/>
+    <text x="300" y="693" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-weight="800" font-size="16" fill="#07100B">250 ml</text>
+    <!-- highlighting -->
+    <rect x="196" y="170" width="28" height="600" fill="url(#shine)"/>
+    <rect x="376" y="170" width="12" height="600" fill="#FFFFFF" opacity="0.1"/>
+  </g>
+
+  <!-- top and bottom rims -->
+  <ellipse cx="300" cy="183" rx="122" ry="27" fill="url(#canTop)"/>
+  <ellipse cx="300" cy="185" rx="108" ry="20" fill="#D7DDD9"/>
+  <ellipse cx="300" cy="187" rx="94" ry="15" fill="#9BA6A0"/>
+  <path d="M270 180c8-12 44-14 58-4 7 5 2 12-8 14-12 3-38 2-47-2-5-2-6-5-3-8z" fill="#E9EEEA"/>
+  <ellipse cx="300" cy="733" rx="122" ry="27" fill="url(#canTop)"/>
+  <path d="M178 735 C210 770 390 770 422 735 L422 748 C392 776 208 776 178 748 Z" fill="#6F7A74" opacity="0.65"/>
+
+  <!-- droplets -->
+  <g fill="#FFFFFF" opacity="0.55">
+    <circle cx="213" cy="438" r="4"/><circle cx="222" cy="462" r="2.4"/><circle cx="205" cy="474" r="2"/>
+    <circle cx="386" cy="404" r="3.4"/><circle cx="394" cy="432" r="2.2"/><circle cx="378" cy="452" r="2.6"/>
+    <circle cx="238" cy="602" r="2.8"/><circle cx="366" cy="624" r="3.2"/><circle cx="356" cy="648" r="2"/>
+  </g>
+</svg>
