@@ -34,7 +34,7 @@
   <ellipse cx="300" cy="500" rx="270" ry="330" fill="url(#glow)"/>
 
   <!-- can body -->
-  <path d="M178 186 C178 160 422 160 422 182 L422 730 C422 766 178 766 178 730 Z" fill="url(#canBody)"/>
+  <path d="M178 186 C178 160 422 160 422 186 L422 730 C422 766 178 766 178 730 Z" fill="url(#canBody)"/>
   <g clip-path="url(#canClip)">
     <!-- neon scene -->
     <circle cx="392" cy="228" r="70" fill="#B6FF39" opacity="0.16"/>
