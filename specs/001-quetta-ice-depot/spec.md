@@ -54,7 +54,7 @@ As a visitor, I want the address, map link and contact actions, so that I can vi
 - **FR-015** The site MUST include event-use guidance for weddings/walimas, mehndi/mayun and aqiqah/birthday/family dawats.
 - **FR-016** The site MUST include the Noor Masjid Road, Block 2 PECHS address and a Google Maps link.
 - **FR-017** The site MUST NOT require a backend, login, payment gateway or cookie consent to place an order.
-- **FR-018** The layout MUST work at 360px, 768px and 1280px widths without horizontal scroll.
+- **FR-018** The layout MUST work at 360px, 768px and 1280px widths without horizontal scroll. On phones, the catalogue MUST show one product card per row, and the built CSS MUST use classic `(max-width: ...)` media queries so older mobile browsers get the same responsive layout.
 - **FR-019** Motion MUST be disabled or reduced when `prefers-reduced-motion: reduce` is set.
 - **FR-020** All images MUST be local files under `public/images/products/`.
 

@@ -64,6 +64,7 @@ Feature: `001-quetta-ice-depot` · All tasks completed on 2026-12-29.
 - [X] T040 Apply owner-confirmed call/WhatsApp number `+92 340 2042817` and daily hours `9:00 AM – 11:00 PM` to the site and docs; verify the build, tel link and WhatsApp links
 - [X] T041 Commit the website and push it to the GitHub repository
 - [X] T042 Convert product photos from JPG to 240px WebP so the full repo fits the GitHub integration upload limit; verify the build
+- [X] T043 Set a legacy CSS build target so media queries stay `(max-width: ...)`, keep one product card per row on phones, and verify the built CSS
 
 ## Dependencies
 
